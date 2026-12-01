@@ -2436,7 +2436,7 @@ dependencies = [
  "approx",
  "criterion",
  "feos",
- "feos-core 0.10.5",
+ "feos-core 0.11.0",
  "feos-dft 0.10.5",
  "thiserror 2.0.21",
  "tpt-sci-grid",
