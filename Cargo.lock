@@ -781,7 +781,7 @@ checksum = "4cf89e3de2116d42a2aa36382f79aaf7d4157ae05489bf3c269f60e1dcd7795a"
 dependencies = [
  "feos-core 0.11.0",
  "feos-derive",
- "feos-dft 0.11.0",
+ "feos-dft",
  "indexmap",
  "itertools 0.15.0",
  "nalgebra",
@@ -839,24 +839,6 @@ dependencies = [
  "proc-macro2",
  "quote",
  "syn 1.0.109",
-]
-
-[[package]]
-name = "feos-dft"
-version = "0.10.5"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "aadfcd9f917533505c53906363bf5a69a3b75d96e8fcdaf4ad6c5b11b2d48cd7"
-dependencies = [
- "feos-core 0.10.5",
- "libm",
- "nalgebra",
- "ndarray",
- "num-dual 0.14.2",
- "num-traits",
- "petgraph",
- "quantity 0.14.1",
- "rustdct",
- "rustfft",
 ]
 
 [[package]]
@@ -1730,7 +1712,6 @@ checksum = "f9bd381e5de017fafd4b50731ab58add9053ceaf576b08766f3a16ecb0154185"
 dependencies = [
  "document-features",
  "nalgebra",
- "ndarray",
  "num-dual 0.14.2",
  "num-traits",
 ]
@@ -2437,7 +2418,7 @@ dependencies = [
  "criterion",
  "feos",
  "feos-core 0.10.5",
- "feos-dft 0.10.5",
+ "feos-dft",
  "thiserror 2.0.21",
  "tpt-sci-grid",
 ]
