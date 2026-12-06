@@ -574,9 +574,9 @@ checksum = "930c7171c8df9fb1782bdf9b918ed9ed2d33d1d22300abb754f9085bc48bf8e8"
 
 [[package]]
 name = "diffsol"
-version = "0.20.1"
+version = "0.20.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "07973b0e69f5e4afa9ef49c9e9460c9974347ea85a474b654cbcfd14cb2a994c"
+checksum = "3069e9367bd43146ed0d9cff35c4e24eb61620d24aad95e9fe3df34749b2b56c"
 dependencies = [
  "diffsol-la",
  "diffsol-nl",
