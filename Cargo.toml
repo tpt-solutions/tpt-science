@@ -91,7 +91,7 @@ tpt-sci-units = { version = "0.1.0", path = "crates/tpt-sci-units" }
 # Shared external dev/build dependencies.
 thiserror = "2"
 anyhow = "1.0"
-approx = "0.5"
+approx = "0.7"
 # `criterion` is a benchmark dependency; listed here (not under a
 # `[workspace.dev-dependencies]` table, which Cargo does not support for
 # `workspace = true` inheritance) so crates can pull it into their
