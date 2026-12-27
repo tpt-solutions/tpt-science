@@ -763,15 +763,15 @@ checksum = "da7c62ceae207dd37ea5b845da6a0696c799f85e97da1ab5b7910be3c1c80223"
 
 [[package]]
 name = "feos"
-version = "0.11.0"
+version = "0.12.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "4cf89e3de2116d42a2aa36382f79aaf7d4157ae05489bf3c269f60e1dcd7795a"
+checksum = "f13236468f9afb3d105a34f90a10d810fa87f9351a39711a62523b8bf87ee2bc"
 dependencies = [
- "feos-core",
+ "feos-core 0.12.0",
  "feos-derive",
- "feos-dft",
+ "feos-dft 0.12.0",
  "indexmap",
- "itertools 0.15.0",
+ "itertools 0.16.0",
  "nalgebra",
  "ndarray",
  "num-dual",
@@ -801,10 +801,27 @@ dependencies = [
 ]
 
 [[package]]
-name = "feos-derive"
-version = "0.11.0"
+name = "feos-core"
+version = "0.12.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "f922382f6aa9501ea3babf7ac3d83324128e54f14e9e1ca56152d2a5ceb31303"
+checksum = "b7adae18033f76984479f1b5adce16a03d3e5c6ae5e143dc53f7f45064259b9c"
+dependencies = [
+ "indexmap",
+ "itertools 0.16.0",
+ "nalgebra",
+ "num-dual",
+ "num-traits",
+ "quantity",
+ "serde",
+ "serde_json",
+ "thiserror 2.0.21",
+]
+
+[[package]]
+name = "feos-derive"
+version = "0.12.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "64ea106039b5f6d83d34b858b8604fd3f19c2405ebd3e85975fd7330c8757ec0"
 dependencies = [
  "proc-macro2",
  "quote",
@@ -817,7 +834,26 @@ version = "0.11.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "ea8616dedbad2b7a05deac5bab92db19806d665fc262dad4fb06218141f015e2"
 dependencies = [
- "feos-core",
+ "feos-core 0.11.0",
+ "indexmap",
+ "libm",
+ "nalgebra",
+ "ndarray",
+ "num-dual",
+ "num-traits",
+ "petgraph",
+ "quantity",
+ "rustdct",
+ "rustfft",
+]
+
+[[package]]
+name = "feos-dft"
+version = "0.12.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "cfa8f690d73cfa192f000e4358962d24b26d618c91099fe8a87e8598695f1d7a"
+dependencies = [
+ "feos-core 0.12.0",
  "indexmap",
  "libm",
  "nalgebra",
@@ -1158,6 +1194,15 @@ name = "itertools"
 version = "0.15.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "8b4baf93f58d4425749ca49a51c50ebab072c5df6994d08fed93541c331481dc"
+dependencies = [
+ "either",
+]
+
+[[package]]
+name = "itertools"
+version = "0.16.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "de7aab33a5f321dcd218eee5771b2b5fab21fcc09c39b40b7e2adb8fd882bfe8"
 dependencies = [
  "either",
 ]
@@ -2348,8 +2393,8 @@ dependencies = [
  "approx 0.7.0",
  "criterion",
  "feos",
- "feos-core",
- "feos-dft",
+ "feos-core 0.11.0",
+ "feos-dft 0.11.0",
  "thiserror 2.0.21",
  "tpt-sci-grid",
 ]
