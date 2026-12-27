@@ -767,9 +767,9 @@ version = "0.11.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "4cf89e3de2116d42a2aa36382f79aaf7d4157ae05489bf3c269f60e1dcd7795a"
 dependencies = [
- "feos-core",
+ "feos-core 0.11.0",
  "feos-derive",
- "feos-dft",
+ "feos-dft 0.11.1",
  "indexmap",
  "itertools 0.15.0",
  "nalgebra",
@@ -801,6 +801,23 @@ dependencies = [
 ]
 
 [[package]]
+name = "feos-core"
+version = "0.12.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "b7adae18033f76984479f1b5adce16a03d3e5c6ae5e143dc53f7f45064259b9c"
+dependencies = [
+ "indexmap",
+ "itertools 0.16.0",
+ "nalgebra",
+ "num-dual",
+ "num-traits",
+ "quantity",
+ "serde",
+ "serde_json",
+ "thiserror 2.0.21",
+]
+
+[[package]]
 name = "feos-derive"
 version = "0.11.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -813,11 +830,30 @@ dependencies = [
 
 [[package]]
 name = "feos-dft"
-version = "0.11.0"
+version = "0.11.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "ea8616dedbad2b7a05deac5bab92db19806d665fc262dad4fb06218141f015e2"
+checksum = "b77056c18ad5ca2bfbaee393a55261cb4267c3251b191615f3da4738419b1e09"
 dependencies = [
- "feos-core",
+ "feos-core 0.11.0",
+ "indexmap",
+ "libm",
+ "nalgebra",
+ "ndarray",
+ "num-dual",
+ "num-traits",
+ "petgraph",
+ "quantity",
+ "rustdct",
+ "rustfft",
+]
+
+[[package]]
+name = "feos-dft"
+version = "0.12.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "cfa8f690d73cfa192f000e4358962d24b26d618c91099fe8a87e8598695f1d7a"
+dependencies = [
+ "feos-core 0.12.0",
  "indexmap",
  "libm",
  "nalgebra",
@@ -1158,6 +1194,15 @@ name = "itertools"
 version = "0.15.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "8b4baf93f58d4425749ca49a51c50ebab072c5df6994d08fed93541c331481dc"
+dependencies = [
+ "either",
+]
+
+[[package]]
+name = "itertools"
+version = "0.16.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "de7aab33a5f321dcd218eee5771b2b5fab21fcc09c39b40b7e2adb8fd882bfe8"
 dependencies = [
  "either",
 ]
@@ -2348,8 +2393,8 @@ dependencies = [
  "approx 0.7.0",
  "criterion",
  "feos",
- "feos-core",
- "feos-dft",
+ "feos-core 0.11.0",
+ "feos-dft 0.12.0",
  "thiserror 2.0.21",
  "tpt-sci-grid",
 ]
