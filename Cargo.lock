@@ -55,12 +55,9 @@ dependencies = [
 
 [[package]]
 name = "approx"
-version = "0.7.0"
+version = "0.7.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "b26ef1abb587d09002f7f3167b3fffc877cbcbb4639fb6c1a701579b4510757a"
-dependencies = [
- "paste",
-]
+checksum = "28ac12ddbd5e72509982e9f80db596a54bbf212bf464cfffd33a91c19f210c49"
 
 [[package]]
 name = "arbitrary"
@@ -2288,7 +2285,7 @@ dependencies = [
 name = "tpt-sci-astro"
 version = "0.1.1"
 dependencies = [
- "approx 0.7.0",
+ "approx 0.7.2",
  "criterion",
  "thiserror 2.0.21",
  "tpt-math-linalg",
@@ -2299,7 +2296,7 @@ dependencies = [
 name = "tpt-sci-cfd-core"
 version = "0.2.0"
 dependencies = [
- "approx 0.7.0",
+ "approx 0.7.2",
  "criterion",
  "thiserror 2.0.21",
  "tpt-math-linalg",
@@ -2311,7 +2308,7 @@ dependencies = [
 name = "tpt-sci-chemoinformatics"
 version = "0.1.0"
 dependencies = [
- "approx 0.7.0",
+ "approx 0.7.2",
  "criterion",
  "thiserror 2.0.21",
  "tpt-math-prob-core",
@@ -2332,7 +2329,7 @@ dependencies = [
 name = "tpt-sci-climate"
 version = "0.2.0"
 dependencies = [
- "approx 0.7.0",
+ "approx 0.7.2",
  "criterion",
  "thiserror 2.0.21",
  "tpt-math-linalg",
@@ -2345,7 +2342,7 @@ dependencies = [
 name = "tpt-sci-dft-classical"
 version = "0.1.0"
 dependencies = [
- "approx 0.7.0",
+ "approx 0.7.2",
  "criterion",
  "feos",
  "feos-core",
@@ -2358,7 +2355,7 @@ dependencies = [
 name = "tpt-sci-dft-electronic"
 version = "0.1.1"
 dependencies = [
- "approx 0.7.0",
+ "approx 0.7.2",
  "criterion",
  "thiserror 2.0.21",
  "tpt-math-linalg",
@@ -2369,7 +2366,7 @@ dependencies = [
 name = "tpt-sci-electrophys"
 version = "0.1.0"
 dependencies = [
- "approx 0.7.0",
+ "approx 0.7.2",
  "criterion",
  "thiserror 2.0.21",
  "tpt-math-linalg",
@@ -2381,7 +2378,7 @@ dependencies = [
 name = "tpt-sci-grid"
 version = "0.1.0"
 dependencies = [
- "approx 0.7.0",
+ "approx 0.7.2",
  "criterion",
  "proptest",
  "thiserror 2.0.21",
@@ -2393,7 +2390,7 @@ dependencies = [
 name = "tpt-sci-hemodynamics"
 version = "0.1.1"
 dependencies = [
- "approx 0.7.0",
+ "approx 0.7.2",
  "criterion",
  "num-complex",
  "thiserror 2.0.21",
@@ -2406,7 +2403,7 @@ dependencies = [
 name = "tpt-sci-image"
 version = "0.1.1"
 dependencies = [
- "approx 0.7.0",
+ "approx 0.7.2",
  "criterion",
  "rayon",
  "thiserror 2.0.21",
@@ -2418,7 +2415,7 @@ dependencies = [
 name = "tpt-sci-kinetics"
 version = "0.1.1"
 dependencies = [
- "approx 0.7.0",
+ "approx 0.7.2",
  "criterion",
  "thiserror 2.0.21",
  "tpt-sci-ode",
@@ -2430,7 +2427,7 @@ dependencies = [
 name = "tpt-sci-md"
 version = "0.1.1"
 dependencies = [
- "approx 0.7.0",
+ "approx 0.7.2",
  "criterion",
  "num-complex",
  "rayon",
@@ -2443,7 +2440,7 @@ dependencies = [
 name = "tpt-sci-ocean"
 version = "0.1.1"
 dependencies = [
- "approx 0.7.0",
+ "approx 0.7.2",
  "criterion",
  "thiserror 2.0.21",
  "tpt-math-linalg",
@@ -2455,7 +2452,7 @@ dependencies = [
 name = "tpt-sci-ode"
 version = "0.2.0"
 dependencies = [
- "approx 0.7.0",
+ "approx 0.7.2",
  "cranelift-codegen",
  "cranelift-frontend",
  "cranelift-jit",
@@ -2474,7 +2471,7 @@ dependencies = [
 name = "tpt-sci-physics-rigid"
 version = "0.1.1"
 dependencies = [
- "approx 0.7.0",
+ "approx 0.7.2",
  "criterion",
  "thiserror 2.0.21",
  "tpt-math-linalg",
@@ -2484,7 +2481,7 @@ dependencies = [
 name = "tpt-sci-ppl"
 version = "0.1.1"
 dependencies = [
- "approx 0.7.0",
+ "approx 0.7.2",
  "criterion",
  "rayon",
  "serde",
@@ -2500,7 +2497,7 @@ dependencies = [
 name = "tpt-sci-quantum"
 version = "0.1.0"
 dependencies = [
- "approx 0.7.0",
+ "approx 0.7.2",
  "criterion",
  "num-complex",
  "thiserror 2.0.21",
@@ -2512,7 +2509,7 @@ dependencies = [
 name = "tpt-sci-reaction-network"
 version = "0.1.1"
 dependencies = [
- "approx 0.7.0",
+ "approx 0.7.2",
  "criterion",
  "rayon",
  "serde",
@@ -2526,7 +2523,7 @@ dependencies = [
 name = "tpt-sci-sim-core"
 version = "0.1.0"
 dependencies = [
- "approx 0.7.0",
+ "approx 0.7.2",
  "criterion",
  "serde",
  "serde_json",
