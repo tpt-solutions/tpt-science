@@ -573,7 +573,7 @@ dependencies = [
  "petgraph",
  "serde",
  "serde_json",
- "thiserror 2.0.21",
+ "thiserror 2.0.24",
 ]
 
 [[package]]
@@ -586,7 +586,7 @@ dependencies = [
  "faer-traits",
  "nalgebra",
  "num-traits",
- "thiserror 2.0.21",
+ "thiserror 2.0.24",
 ]
 
 [[package]]
@@ -598,7 +598,7 @@ dependencies = [
  "diffsol-la",
  "log",
  "num-traits",
- "thiserror 2.0.21",
+ "thiserror 2.0.24",
 ]
 
 [[package]]
@@ -780,7 +780,7 @@ dependencies = [
  "quantity",
  "serde",
  "serde_json",
- "thiserror 2.0.21",
+ "thiserror 2.0.24",
 ]
 
 [[package]]
@@ -797,7 +797,7 @@ dependencies = [
  "quantity",
  "serde",
  "serde_json",
- "thiserror 2.0.21",
+ "thiserror 2.0.24",
 ]
 
 [[package]]
@@ -2093,11 +2093,11 @@ dependencies = [
 
 [[package]]
 name = "thiserror"
-version = "2.0.21"
+version = "2.0.24"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "09e52cb86a36cede5cb101bf8908837b3e4c6e5e59fe7fd85c23fb56200d189e"
+checksum = "c21300cb2a837045128c2d4c73955e9e85128ad08d789c1b41c24ee1b116d8d6"
 dependencies = [
- "thiserror-impl 2.0.21",
+ "thiserror-impl 2.0.24",
 ]
 
 [[package]]
@@ -2113,9 +2113,9 @@ dependencies = [
 
 [[package]]
 name = "thiserror-impl"
-version = "2.0.21"
+version = "2.0.24"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "fe5197923287db20a58125f0bc85c062f7f2c892de97b18c356f9efb14b28524"
+checksum = "a34eeede7ab47a68da2c8682932c532f95f05d48040854615b1abea0beb3f2a1"
 dependencies = [
  "proc-macro2",
  "quote",
@@ -2290,7 +2290,7 @@ version = "0.1.1"
 dependencies = [
  "approx 0.7.0",
  "criterion",
- "thiserror 2.0.21",
+ "thiserror 2.0.24",
  "tpt-math-linalg",
  "tpt-sci-units",
 ]
@@ -2301,7 +2301,7 @@ version = "0.2.0"
 dependencies = [
  "approx 0.7.0",
  "criterion",
- "thiserror 2.0.21",
+ "thiserror 2.0.24",
  "tpt-math-linalg",
  "tpt-sci-grid",
  "tpt-sci-kinetics",
@@ -2313,7 +2313,7 @@ version = "0.1.0"
 dependencies = [
  "approx 0.7.0",
  "criterion",
- "thiserror 2.0.21",
+ "thiserror 2.0.24",
  "tpt-math-prob-core",
 ]
 
@@ -2334,7 +2334,7 @@ version = "0.2.0"
 dependencies = [
  "approx 0.7.0",
  "criterion",
- "thiserror 2.0.21",
+ "thiserror 2.0.24",
  "tpt-math-linalg",
  "tpt-sci-grid",
  "tpt-sci-ode",
@@ -2350,7 +2350,7 @@ dependencies = [
  "feos",
  "feos-core",
  "feos-dft",
- "thiserror 2.0.21",
+ "thiserror 2.0.24",
  "tpt-sci-grid",
 ]
 
@@ -2360,7 +2360,7 @@ version = "0.1.1"
 dependencies = [
  "approx 0.7.0",
  "criterion",
- "thiserror 2.0.21",
+ "thiserror 2.0.24",
  "tpt-math-linalg",
  "tpt-sci-grid",
 ]
@@ -2371,7 +2371,7 @@ version = "0.1.0"
 dependencies = [
  "approx 0.7.0",
  "criterion",
- "thiserror 2.0.21",
+ "thiserror 2.0.24",
  "tpt-math-linalg",
  "tpt-sci-grid",
  "tpt-sci-ode",
@@ -2384,7 +2384,7 @@ dependencies = [
  "approx 0.7.0",
  "criterion",
  "proptest",
- "thiserror 2.0.21",
+ "thiserror 2.0.24",
  "tpt-math-linalg",
  "tpt-math-numeric",
 ]
@@ -2396,7 +2396,7 @@ dependencies = [
  "approx 0.7.0",
  "criterion",
  "num-complex",
- "thiserror 2.0.21",
+ "thiserror 2.0.24",
  "tpt-math-linalg",
  "tpt-sci-cfd-core",
  "tpt-sci-ode",
@@ -2409,7 +2409,7 @@ dependencies = [
  "approx 0.7.0",
  "criterion",
  "rayon",
- "thiserror 2.0.21",
+ "thiserror 2.0.24",
  "tpt-math-linalg",
  "tpt-math-signal-fft",
 ]
@@ -2420,7 +2420,7 @@ version = "0.1.1"
 dependencies = [
  "approx 0.7.0",
  "criterion",
- "thiserror 2.0.21",
+ "thiserror 2.0.24",
  "tpt-sci-ode",
  "tpt-sci-reaction-network",
  "tpt-sci-units",
@@ -2434,7 +2434,7 @@ dependencies = [
  "criterion",
  "num-complex",
  "rayon",
- "thiserror 2.0.21",
+ "thiserror 2.0.24",
  "tpt-math-linalg",
  "tpt-math-signal-fft",
 ]
@@ -2445,7 +2445,7 @@ version = "0.1.1"
 dependencies = [
  "approx 0.7.0",
  "criterion",
- "thiserror 2.0.21",
+ "thiserror 2.0.24",
  "tpt-math-linalg",
  "tpt-sci-cfd-core",
  "tpt-sci-grid",
@@ -2466,7 +2466,7 @@ dependencies = [
  "proptest",
  "serde",
  "target-lexicon",
- "thiserror 2.0.21",
+ "thiserror 2.0.24",
  "tpt-math-numeric",
 ]
 
@@ -2476,7 +2476,7 @@ version = "0.1.1"
 dependencies = [
  "approx 0.7.0",
  "criterion",
- "thiserror 2.0.21",
+ "thiserror 2.0.24",
  "tpt-math-linalg",
 ]
 
@@ -2488,7 +2488,7 @@ dependencies = [
  "criterion",
  "rayon",
  "serde",
- "thiserror 2.0.21",
+ "thiserror 2.0.24",
  "tpt-math-autodiff-rev",
  "tpt-math-linalg",
  "tpt-math-prob-bayes",
@@ -2503,7 +2503,7 @@ dependencies = [
  "approx 0.7.0",
  "criterion",
  "num-complex",
- "thiserror 2.0.21",
+ "thiserror 2.0.24",
  "tpt-math-linalg",
  "tpt-math-prob-core",
 ]
@@ -2517,7 +2517,7 @@ dependencies = [
  "rayon",
  "serde",
  "serde_json",
- "thiserror 2.0.21",
+ "thiserror 2.0.24",
  "tpt-math-prob-core",
  "tpt-sci-ode",
 ]
@@ -2530,7 +2530,7 @@ dependencies = [
  "criterion",
  "serde",
  "serde_json",
- "thiserror 2.0.21",
+ "thiserror 2.0.24",
  "tpt-math-linalg",
  "tpt-sci-climate",
  "tpt-sci-electrophys",
